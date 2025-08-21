@@ -7,23 +7,23 @@ id_pattern = re.compile(r'^.\d+$')
 
 class Config(object):
     # pyro client config
-    API_ID = os.environ.get("API_ID", "")  # ⚠️ Required
-    API_HASH = os.environ.get("API_HASH", "")  # ⚠️ Required
-    BOT_TOKEN = os.environ.get("BOT_TOKEN", "")  # ⚠️ Required
+    API_ID = os.environ.get("API_ID", "27846034")  # ⚠️ Required
+    API_HASH = os.environ.get("API_HASH", "980caee71c20f6babaf86d985f5af9e5")  # ⚠️ Required
+    BOT_TOKEN = os.environ.get("BOT_TOKEN", "7976191427:AAFYxlIWAaDPPBeYBwgh3GKT1ysfUP_ceGI")  # ⚠️ Required
 
     # database config
-    DB_URL = os.environ.get("DB_URL", "")  # ⚠️ Required
-    DB_NAME = os.environ.get("DB_NAME", "AutoAcceptBot")
+    DB_URL = os.environ.get("DB_URL", "mongodb+srv://neetfusionin:neetfusionin@cluster0.c7aecmc.mongodb.net/?retryWrites=true&w=majority&appName=Cluster0")  # ⚠️ Required
+    DB_NAME = os.environ.get("DB_NAME", "neetfusionin")
 
     # other configs
     BOT_UPTIME = time.time()
     START_PIC = os.environ.get("START_PIC", "https://telegra.ph/file/0ceb5f176f3cf877a08b5.jpg")
-    ADMIN = int(os.environ.get('ADMIN', ''))  # ⚠️ Required
+    ADMIN = int(os.environ.get('ADMIN', '1320989352'))  # ⚠️ Required
     DEFAULT_WELCOME_MSG = os.environ.get("WELCOME_MSG", "Hey {user},\nYour Request Approved ✅,\n\nWelcome to **{title}**")
     DEFAULT_LEAVE_MSG = os.environ.get("LEAVE_MSG", "By {user},\nSee You Again 👋\n\nFrom **{title}**")
 
     # user client config
-    SESSION = os.environ.get("SESSION", "")  # ⚠️ Required @SnowStringGenBot
+    SESSION = os.environ.get("SESSION", "Media_Search")  # ⚠️ Required @SnowStringGenBot
 
     # wes response configuration
     WEBHOOK = bool(os.environ.get("WEBHOOK", True))
